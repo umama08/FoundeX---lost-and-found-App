@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account | FoundeX</title>
+    <meta name="description" content="Join FoundeX and help reunite lost items within your community." />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body class="auth-page">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="/" class="logo">
+                <span class="logo-text">FoundeX</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/#features">Features</a></li>
+                <li><a href="/#categories">Categories</a></li>
+                <li><a href="/about.html">About Us</a></li>
+                <li><a href="/contact.html">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="/signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="auth-main">
+        <div class="auth-container">
+            <div class="auth-card card animate">
+                <div class="auth-header">
+                    <h1>Create Account</h1>
+                    <p>Be part of the community that reunites people with their belongings.</p>
+                </div>
+
+                <form id="signup-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="fullname" name="fullname" placeholder="John Doe" autocomplete="name"
+                                required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" id="email" name="email" placeholder="john@example.com"
+                                autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password" name="password" placeholder="••••••••"
+                                autocomplete="new-password" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-shield-check"></i>
+                            <input type="password" id="confirm-password" name="confirm-password" placeholder="••••••••"
+                                autocomplete="new-password" required>
+                        </div>
+                    </div>
+
+                    <div class="auth-terms">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the <a href="#">Terms of Service</a></label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Create Account</button>
+                </form>
+
+                <div class="auth-divider">
+                    <span>Or continue with</span>
+                </div>
+
+                <div class="social-auth">
+                    <button class="btn btn-outline" id="google-signup">
+                        <i class="fa-brands fa-google" style="color: #DB4437;"></i> Google
+                    </button>
+                </div>
+
+                <div class="auth-footer text-center">
+                    <p>Already have an account? <a href="/login.html" class="login-link">Sign In</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+
+    <!-- Signup Success Modal -->
+    <div id="signup-success-modal" class="modal">
+        <div class="modal-content success-confirmation animate">
+            <div class="success-header">
+                <div class="success-icon-large">
+                    <i class="fa-solid fa-envelope-circle-check"></i>
+                </div>
+                <h2>Account Created Successfully 🎉</h2>
+                <p>We've sent a verification email to your registered account.</p>
+            </div>
+
+            <div class="success-body">
+                <div class="verification-notice">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p>Please check your <strong>inbox and spam folder</strong> and click the verification link to
+                        activate your account.</p>
+                </div>
+                <p class="verification-warning">
+                    <strong>Note:</strong> You won't be able to log in until your email is verified.
+                </p>
+
+                <div class="resend-wrapper">
+                    <p>Didn't receive the email? <a href="#" id="resend-verification" class="accent-link">Resend
+                            verification email</a></p>
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <button id="close-signup-success" class="btn btn-primary w-100">Got it, take me to Login</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In | FoundeX</title>
+    <meta name="description" content="Log in to your FoundeX account to manage your reports and find lost items." />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body class="auth-page">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="/" class="logo">
+                <span class="logo-text">FoundeX</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/#features">Features</a></li>
+                <li><a href="/#categories">Categories</a></li>
+                <li><a href="/about.html">About Us</a></li>
+                <li><a href="/contact.html">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="/signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="auth-main">
+        <div class="auth-container">
+            <div class="auth-card card animate">
+                <div class="auth-header">
+                    <h1>Welcome Back</h1>
+                    <p>Enter your credentials to access your university account.</p>
+                </div>
+
+                <form id="login-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" id="email" name="email" placeholder="student@jinnah.edu"
+                                autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password" name="password" placeholder="••••••••"
+                                autocomplete="current-password" required>
+                        </div>
+                    </div>
+
+                    <div class="auth-options mb-4"
+                        style="display: flex; justify-content: space-between; align-items: center; margin: -0.5rem 0 1.5rem;">
+                        <div class="auth-terms" style="margin: 0;">
+                            <input type="checkbox" id="remember">
+                            <label for="remember"
+                                style="text-transform: none; letter-spacing: normal; font-size: 0.85rem;">Remember
+                                me</label>
+                        </div>
+                        <a href="#" style="font-size: 0.85rem; color: var(--primary); font-weight: 700;">Forgot
+                            Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Sign In</button>
+                </form>
+
+                <div class="auth-divider">
+                    <span>Or login with</span>
+                </div>
+
+                <div class="social-auth">
+                    <button class="btn btn-outline" id="google-login">
+                        <i class="fa-brands fa-google" style="color: #DB4437;"></i> Google
+                    </button>
+                </div>
+
+                <div class="auth-footer text-center">
+                    <p>New to FoundeX? <a href="/signup.html" class="login-link">Create Account</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
