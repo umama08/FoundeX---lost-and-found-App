@@ -4,9 +4,6 @@ FoundeX is a modern, responsive web application designed to help university stud
 
 ![FoundeX Platform](https://foundex-uni.vercel.app/vite.svg)
 
-## 🌐 Live Demo
-The application is deployed and live at: **[foundex-uni.vercel.app](https://foundex-uni.vercel.app)**
-
 ## ✨ Key Features
 - **Secure Authentication**: User sign-up, login, and Google OAuth powered by Supabase.
 - **Real-time Reporting**: Instantly report lost or found items with photos, descriptions, and location tags.
