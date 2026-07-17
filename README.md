@@ -1,6 +1,8 @@
 # FoundeX - Lost and Found Platform
 
 FoundeX is a modern, responsive web application designed to help university students and faculty easily report, find, and return lost items on campus. 
+## 🌐 Live Demo
+The application is deployed and live at: *[foundex-uni.vercel.app](https://foundex-uni.vercel.app)*
 
 ![FoundeX Platform](https://foundex-uni.vercel.app/vite.svg)
 
